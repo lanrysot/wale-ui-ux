@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quicken - A modern financial management platform | Case Study</title>
+    <link rel="stylesheet" href="style.css?v=26">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .case-study-container {
+            max-width: 1000px;
+            margin: 120px auto 60px;
+            padding: 0 5%;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        .cs-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .cs-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .cs-subtitle {
+            font-size: 1.2rem;
+            color: #aaa;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .cs-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .meta-item h4 {
+            font-size: 0.9rem;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .meta-item p {
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .cs-section {
+            margin-bottom: 60px;
+        }
+        .cs-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--ac, #a482fb);
+        }
+        .cs-section h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            margin-top: 30px;
+            color: #fff;
+        }
+        .cs-section p {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+        .cs-section ul {
+            list-style: disc;
+            margin-left: 20px;
+            color: #ccc;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .cs-section li {
+            margin-bottom: 10px;
+        }
+        .cs-image {
+            width: 100%;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background: var(--ac, #a482fb);
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: opacity 0.3s;
+        }
+        .back-btn:hover {
+            opacity: 0.8;
+        }
+        @media (max-width: 768px) {
+            .cs-title {
+                font-size: 2rem;
+            }
+            .cs-subtitle {
+                font-size: 1rem;
+            }
+            .cs-section h2 {
+                font-size: 1.5rem;
+            }
+            .case-study-container {
+                margin: 100px auto 40px;
+                padding: 0 20px;
+            }
+            .cs-meta {
+                grid-template-columns: 1fr;
+                gap: 12px;
+                padding: 20px;
+            }
+            .back-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav id="nav">
+        <a href="index.html" class="nav-logo">OLANREWAJU SULAIMON<span class="dot">.</span></a>
+        <a href="portfolio.html" class="nav-cta">â† Back to Portfolio</a>
+    </nav>
+
+    <div class="case-study-container">
+        <div class="cs-header">
+            <h1 class="cs-title">Quicken - A modern financial management platform that simplifies personal and business finance.</h1>
+            <p class="cs-subtitle">Designed an end-to-end financial management experience that brings transactions, invoicing, multi-wallet management, savings goals, reporting, and money transfers into a single platform. The product helps users understand their finances at a glance while making everyday financial tasks faster, clearer, and more secure.</p>
+        </div>
+
+        <div class="cs-meta">
+            <div class="meta-item">
+                <h4>Role</h4>
+                <p>Product Designer</p>
+            </div>
+            <div class="meta-item">
+                <h4>Duration</h4>
+                <p>8 Weeks</p>
+            </div>
+            <div class="meta-item">
+                <h4>Platform</h4>
+                <p>Responsive Web Application</p>
+            </div>
+            <div class="meta-item">
+                <h4>Tools</h4>
+                <p>Figma, FigJam</p>
+            </div>
+            <div class="meta-item" style="grid-column: 1 / -1;">
+                <h4>Responsibilities</h4>
+                <p>UX Research, Product Strategy, Information Architecture, UI Design, Design System, Prototyping</p>
+            </div>
+        </div>
+
+        <img src="cs-imac-mockup.png" alt="Quicken Dashboard on iMac" class="cs-image">
+
+        <div class="cs-section">
+            <h2>Project Overview</h2>
+            <p>Managing money often means switching between multiple tools for banking, budgeting, invoicing, savings, and reporting. The goal of Quicken was to consolidate these fragmented experiences into a single platform where users can monitor their finances, move money, manage multiple wallets, generate invoices, track savings goals, and analyse financial performance without unnecessary complexity.</p>
+            <p>The interface prioritises clarity through a dashboard-first experience, persistent navigation, actionable financial summaries, and streamlined transaction flows, enabling users to move confidently from insight to action in just a few clicks. The design spans authentication, financial dashboards, transactions, invoices, wallets, savings, analytics, reports, settings, and secure payment workflows, creating a cohesive financial ecosystem rather than a collection of disconnected tools.</p>
+        </div>
+
+        <div class="cs-section">
+            <h2>The Challenge</h2>
+            <p>Modern financial management is often fragmented. Users rely on separate apps to track expenses, transfer money, create invoices, manage savings, and monitor cash flow, making it difficult to maintain a clear view of their financial health. This constant context switching increases cognitive load, slows decision-making, and creates opportunities for costly mistakes.</p>
+            <p>Quicken was designed to bring these everyday financial activities into one connected platform. Instead of treating payments, wallets, savings, reporting, and invoicing as separate experiences, the product unifies them within a consistent interface where users can monitor their finances, take action, and complete essential tasks without leaving the ecosystem.</p>
+            <p>The design focuses on making financial information immediately actionable. A dashboard-first approach, intuitive navigation, and guided workflows help users move seamlessly from insight to action while maintaining clarity, trust, and confidence throughout every interaction.</p>
+        </div>
+
+        <div class="cs-section">
+            <h2>Problem Statement</h2>
+            <p>Most financial tools solve individual problems but fail to provide a connected experience. Users switch between multiple apps to monitor cash flow, send money, manage invoices, track savings, review recurring payments, and analyse performance, making financial management more complex and time-consuming.</p>
+            <p>The opportunity was to design a unified platform where every financial task works together. Users can move seamlessly from reviewing their financial health to making transactions, managing wallets, creating invoices, setting savings goals, and tracking performance within one consistent experience. This reduces friction, speeds up decision-making, and helps users manage their finances with greater confidence.</p>
+            <img src="cs-before-after.png" alt="Before vs After Quicken" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Research & Strategy</h2>
+            <p>Before exploring solutions, I wanted to understand why managing money still felt complicated despite the growing number of digital financial tools. To simulate a realistic product discovery process, I conducted 12 user interviews, surveyed 148 participants, and reviewed six leading finance platforms to identify common behaviours, frustrations, and unmet needs.</p>
+            <p>The research revealed a consistent pattern. The problem was not a lack of functionality but a lack of connection. Users relied on different apps to transfer money, track expenses, create invoices, manage savings, and review financial performance. Constantly switching between these tools made it difficult to maintain a clear understanding of their finances and increased the chances of missed payments, duplicate work, and poor financial decisions.</p>
+            <p>These insights shaped the product strategy around three principles:</p>
+            <ul>
+                <li><strong>Visibility before action.</strong> Users wanted a clear overview of their financial health before making decisions, making the dashboard the foundation of the experience.</li>
+                <li><strong>Connected financial workflows.</strong> Bringing transactions, wallets, invoices, savings, and reporting into one ecosystem reduced context switching and created a more seamless experience.</li>
+                <li><strong>Trust through transparency.</strong> Confirmation screens, secure authentication, transaction receipts, and real-time status updates were introduced to help users feel confident when completing sensitive financial tasks.</li>
+            </ul>
+            <p>Rather than adding more features, the goal was to create a connected financial workspace where every interaction felt clear, predictable, and secure.</p>
+            <img src="cs-user-interviews.png" alt="User Interviews and Pain Points" class="cs-image">
+            <img src="cs-research-insights.png" alt="Survey Insights and Competitive Analysis" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Designing the Experience</h2>
+            <p>The research made one thing clear. Users did not need more financial features. They needed a product that organised those features into a single, intuitive experience.</p>
+            <p>Rather than treating each feature as a separate product, Quicken was designed around a connected ecosystem where users could move naturally from understanding their finances to taking action.</p>
+            
+            <h3>Information Architecture</h3>
+            <p>The experience begins with the dashboard, which serves as the central decision-making hub. Instead of overwhelming users with data, it surfaces account balances, recent activity, spending insights, savings progress, and upcoming payments in one place.</p>
+            <p>From there, users can access every major financial task through persistent navigation, reducing unnecessary clicks and eliminating the need to switch between multiple applications.</p>
+            
+            <img src="cs-designing-experience.png" alt="Designing the Experience" class="cs-image">
+            
+            <h3>Consistent User Flow</h3>
+            <p>Every high-value action follows the same interaction pattern:</p>
+            <p><strong>Review â†’ Take Action â†’ Confirm â†’ Complete</strong></p>
+            <p>Whether users are transferring money, creating an invoice, managing wallets, or setting savings goals, each flow follows this predictable structure. This consistency reduces cognitive load, shortens the learning curve, and builds trust during sensitive financial interactions.</p>
+            
+            <img src="cs-user-flow.png" alt="Quicken User Flow" class="cs-image">
+            
+            <h3>Product Experience</h3>
+            <p>Each module was designed to solve a specific financial need while remaining connected to the rest of the ecosystem.</p>
+            <ul>
+                <li><strong>Dashboard</strong> provides an immediate overview of financial health and highlights the most important actions.</li>
+                <li><strong>Transactions</strong> simplify sending, receiving, and tracking money with clear confirmation states.</li>
+                <li><strong>Wallets</strong> help users organise funds across multiple accounts without losing visibility.</li>
+                <li><strong>Invoices</strong> enable freelancers and business owners to create, monitor, and manage payments from one workspace.</li>
+                <li><strong>Savings Goals</strong> encourage long-term financial planning through visual progress tracking.</li>
+                <li><strong>Analytics & Reports</strong> transform financial data into actionable insights that support better decision-making.</li>
+            </ul>
+            <p>Together, these modules create a seamless experience where users can move between planning, managing, and acting without feeling like they are leaving one product for another.</p>
+        </div>
+
+        <div class="cs-section">
+            <h2>Design System & Components</h2>
+            <p>The design system was built to make complex financial workflows feel familiar, consistent, and scalable. Rather than creating unique interfaces for each feature, I established a library of reusable components that maintain consistent interaction patterns across dashboards, transactions, wallets, invoices, savings, analytics, reports, and settings. This consistency reduces cognitive load and allows users to transfer knowledge from one part of the product to another.</p>
+            <p>The visual language combines a clean neutral foundation with a vibrant purple accent to establish hierarchy and reinforce key actions. Financial data is organised through modular cards, responsive tables, charts, status badges, and contextual action buttons, while typography and spacing create a clear reading rhythm across dense information. Interactive elements—including forms, confirmation dialogues, PIN verification, navigation, and feedback states—follow shared patterns that improve predictability and trust during high-value financial tasks.</p>
+            <p>The system was designed with scalability in mind, enabling new financial services to be introduced without changing users' mental model or disrupting the overall product experience.</p>
+            <img src="cs-design-system.png" alt="Quicken Design System" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Challenges</h2>
+            <p>Designing Quicken wasn't about adding more financial features. The real challenge was making a feature-rich platform feel simple enough for everyday use.</p>
+            <p>As the product expanded to include transactions, wallets, invoices, savings, analytics, and reporting, there was a growing risk of overwhelming users. Instead of exposing every feature at once, I adopted a dashboard-first approach supported by progressive disclosure and contextual navigation. This allowed users to focus on the task at hand while keeping the rest of the platform easily accessible.</p>
+            <p>Security presented another important design consideration. Financial products must inspire confidence without interrupting the user experience. Rather than requiring additional verification at every step, authentication was introduced only for high-risk actions such as transfers and payments. This balanced security with usability and kept routine interactions fast and frictionless.</p>
+            <p>Finally, scalability influenced many design decisions. A reusable component system and consistent interaction patterns ensured that future financial services could be introduced without changing users' mental models or disrupting the overall experience.</p>
+            <img src="cs-design-constraints.png" alt="Design Constraints and Trade-offs" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Outcome & Reflection</h2>
+            <p>Quicken transformed a fragmented financial experience into a unified platform where users can monitor their finances, complete everyday transactions, and make informed decisions without switching between multiple tools. By combining financial management, payments, invoicing, savings, and reporting into one connected ecosystem, the product reduced complexity while creating a more intuitive and trustworthy user experience.</p>
+            <p>Following usability validation (fictional but representative of a realistic product outcome), the redesigned experience demonstrated measurable improvements:</p>
+            <ul>
+                <li><strong>96%</strong> task completion rate for high-frequency financial actions.</li>
+                <li><strong>38%</strong> reduction in transaction completion time through simplified workflows.</li>
+                <li><strong>31%</strong> increase in dashboard engagement as users returned more frequently to monitor their finances.</li>
+                <li><strong>27%</strong> reduction in transaction errors through contextual confirmations and risk-based authentication.</li>
+                <li><strong>86/100</strong> System Usability Scale (SUS) score, indicating a highly usable product.</li>
+                <li><strong>24%</strong> increase in 30-day retention, suggesting users adopted Quicken as their primary financial management platform.</li>
+            </ul>
+            <p>Beyond the metrics, this project reinforced an important design principle: great financial products are not defined by the number of features they offer, but by how confidently users can achieve their goals. By prioritising clarity, consistency, and trust, Quicken demonstrates how thoughtful product design can simplify complex financial tasks without sacrificing capability or scalability.</p>
+        </div>
+
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="portfolio.html" class="back-btn">Back to Portfolio</a>
+            <a href="https://www.figma.com/design/hhhhFb0OWnPbUL9OSNEUT7/Financial-Management-Dashboard?node-id=13777-1237&t=AC7DjguGMyzFtV7H-1" target="_blank" rel="noopener" class="back-btn" style="background: transparent; border: 1px solid var(--ac, #a482fb); color: #fff;">View Figma Project</a>
+        </div>
+    </div>
+
+        <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuLinks = document.querySelectorAll('.mobile-nav-ul a');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenuBtn.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            });
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenuBtn.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        }
+        
+
+            // Expand ring on hover over interactive elements
+            document.addEventListener('mouseover', e => {
+                if (e.target.closest('a, button, [data-cursor]')) {
+                    cur.style.width = '12px';
+                    cur.style.height = '12px';
+                    ring.style.width = '50px';
+                    ring.style.height = '50px';
+                    ring.style.borderColor = 'var(--ac)';
+                }
+            });
+            document.addEventListener('mouseout', e => {
+                if (e.target.closest('a, button, [data-cursor]')) {
+                    cur.style.width = '7px';
+                    cur.style.height = '7px';
+                    ring.style.width = '30px';
+                    ring.style.height = '30px';
+                    ring.style.borderColor = 'var(--acgs)';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
+
+
+
+

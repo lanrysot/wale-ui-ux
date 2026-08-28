@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plivra - CRM Sales Dashboard | Case Study</title>
+    <link rel="stylesheet" href="style.css?v=26">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .case-study-container {
+            max-width: 1000px;
+            margin: 120px auto 60px;
+            padding: 0 5%;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        .cs-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .cs-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .cs-subtitle {
+            font-size: 1.2rem;
+            color: #aaa;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .cs-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .meta-item h4 {
+            font-size: 0.9rem;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .meta-item p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        .cs-section {
+            margin-bottom: 60px;
+        }
+        .cs-section h2 {
+            font-size: 2rem;
+            margin-bottom: 24px;
+            font-weight: 700;
+            color: var(--ac, #a482fb);
+        }
+        .cs-section p {
+            margin-bottom: 20px;
+            color: #ccc;
+            font-size: 1.1rem;
+        }
+        .cs-section ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            color: #ccc;
+            font-size: 1.1rem;
+        }
+        .cs-section li {
+            margin-bottom: 10px;
+        }
+        .cs-image {
+            width: 100%;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background: var(--ac, #a482fb);
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: opacity 0.3s;
+        }
+        .back-btn:hover {
+            opacity: 0.8;
+        }
+        @media (max-width: 768px) {
+            .cs-title {
+                font-size: 2rem;
+            }
+            .cs-subtitle {
+                font-size: 1rem;
+            }
+            .cs-section h2 {
+                font-size: 1.5rem;
+            }
+            .case-study-container {
+                margin: 100px auto 40px;
+                padding: 0 20px;
+            }
+            .cs-meta {
+                grid-template-columns: 1fr;
+                gap: 12px;
+                padding: 20px;
+            }
+            .back-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAV -->
+  <nav id="nav">
+      <a href="./index.html" class="nav-logo">OLANREWAJU SULAIMON<span class="dot">.</span></a>
+      <ul class="nav-links">
+          <li><a href="./index.html#reel">Case Studies</a></li>
+          <li><a href="./index.html#services">Services</a></li>
+          <li><a href="./index.html#process">Process</a></li>
+          <li><a href="./index.html#about">About</a></li>
+          <li><a href="./index.html#reviews">Reviews</a></li>
+      </ul>
+      <a href="https://cal.com/OLANREWAJU-SULAIMON" class="nav-cta">Start a Project ?</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <span></span>
+          <span></span>
+          <span></span>
+      </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-nav-ul">
+          <li><a href="./index.html#reel">Case Studies</a></li>
+          <li><a href="./index.html#services">Services</a></li>
+          <li><a href="./index.html#process">Process</a></li>
+          <li><a href="./index.html#about">About</a></li>
+          <li><a href="./index.html#reviews">Reviews</a></li>
+          <li><a class="ncta" href="https://cal.com/OLANREWAJU-SULAIMON">Start a Project</a></li>
+      </ul>
+  </div>
+
+    <div class="case-study-container">
+        <div class="cs-header">
+            <h1 class="cs-title">Plivra</h1>
+            <p class="cs-subtitle">An all-in-one platform for creators and SaaS businesses to sell digital products, automate marketing, manage affiliates, and grow recurring revenue from a single workspace.</p>
+        </div>
+
+        <img src="centa-hero-mockup.png" alt="Plivra Hero Image" class="cs-image">
+
+        <div class="cs-meta">
+            <div class="meta-item">
+                <h4>Role</h4>
+                <p>Product Designer</p>
+            </div>
+            <div class="meta-item">
+                <h4>Timeline</h4>
+                <p>8 Weeks</p>
+            </div>
+            <div class="meta-item">
+                <h4>Platform</h4>
+                <p>Responsive Web Application</p>
+            </div>
+            <div class="meta-item">
+                <h4>Responsibilities</h4>
+                <p>Product Strategy, UI/UX Design</p>
+            </div>
+        </div>
+
+        <div class="cs-section">
+            <h2>The Challenge</h2>
+            <p>Digital businesses typically juggle multiple disconnected tools to manage products, customers, payments, affiliates, email marketing, and analytics. This fragmentation creates inefficient workflows, scattered data, and a steep learning curve for business owners trying to scale.</p>
+            <p>The goal was to consolidate these essential capabilities into a single, cohesive platform. Plivra needed to feel intuitive for first-time creators while providing the depth and scalability required by growing SaaS teams, ensuring that complexity was managed without limiting functionality.</p>
+            <img src="centa-problem-solution.png" alt="Problem vs Solution" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Research & Strategy</h2>
+            <p>I conducted 12 in-depth interviews with creators, SaaS founders, and digital product businesses to understand their workflow, challenges, and what they really need in a unified platform.</p>
+            <ul>
+                <li><strong>Too Many Tools:</strong> Users rely on 4-6 different tools to run their business.</li>
+                <li><strong>Scattered Data:</strong> Customer and sales data live in multiple places, making insights hard to get.</li>
+                <li><strong>Time Consuming:</strong> Manual tasks like reporting, payouts, and emails take up too much time.</li>
+                <li><strong>Disconnected Systems:</strong> Affiliates, products, and emails are not connected to the core sales flow.</li>
+            </ul>
+            <p>These insights informed the design strategy: instead of designing around individual modules, the product was structured around how businesses actually operate—focusing on customers, revenue, and growth.</p>
+            <img src="centa-user-interviews.png" alt="User Interviews" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Information Architecture</h2>
+            <p>The experience was approached as a systems design challenge. Before interface design began, the relationships between products, customers, subscriptions, orders, campaigns, affiliates, invoices, and analytics were mapped to understand how information should move throughout the platform.</p>
+            <p>This process established a clear operational model before a single screen was designed. Every module inherited the same navigation patterns, interaction behaviours, and structural logic, creating a product that feels consistent regardless of where users are working.</p>
+            <img src="centa-info-arch.png" alt="Information Architecture" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Designing the Experience</h2>
+            <p>Users are guided through structured workflows that reflect the natural lifecycle of managing a digital business. Complexity is introduced progressively, allowing essential tasks to remain simple while advanced capabilities become available as users move deeper into the product.</p>
+            <ul>
+                <li><strong>Unified Dashboard:</strong> Surfaces the most important business metrics immediately after login (Revenue, subscriptions, customer activity).</li>
+                <li><strong>Product Management:</strong> Creates a single source of truth across the business by connecting directly with subscriptions, customer records, and marketing workflows.</li>
+                <li><strong>Email Marketing:</strong> Integrated into the operational workflow, allowing businesses to communicate without leaving the platform.</li>
+                <li><strong>Affiliate Management:</strong> Businesses can create commission structures and manage payouts from the same workspace used to operate the rest of the business.</li>
+            </ul>
+            <img src="centa-user-flow.png" alt="Low-Fidelity User Flow" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Design System</h2>
+            <p>Consistency was treated as a product requirement rather than a visual exercise. A scalable design system established reusable components, shared interaction patterns, standardised layouts, and a consistent visual language across every module. Tables, forms, dashboards, filters, navigation, and management interfaces follow the same structural principles, reducing cognitive load while making the platform easier to maintain and expand. This foundation enables new capabilities to be introduced without redefining how users interact with the product.</p>
+            <img src="centa-design-system.png" alt="Building a Consistent Experience" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Challenges & Trade-offs</h2>
+            <p>Designing Plivra required balancing functionality with clarity. The experience prioritised progressive disclosure, reusable patterns, and consistent navigation to make a feature-rich platform feel approachable.</p>
+            <p>Key constraints considered included balancing depth of functionality with usability, supporting different user types from solo creators to SaaS teams, maintaining consistency across dozens of management screens, and designing a scalable system capable of accommodating future modules without redesigning the core navigation.</p>
+            <img src="centa-decision-matrix.png" alt="Decision Matrix" class="cs-image">
+        </div>
+
+        <div class="cs-section">
+            <h2>Outcome & Reflection</h2>
+            <p>The final result is a scalable commerce platform that unifies the essential tools required to run a digital business into one cohesive product. Instead of forcing users to manage products, customers, subscriptions, affiliates, email campaigns, and analytics across separate systems, Plivra provides a connected operational workspace where information flows seamlessly between modules.</p>
+            <p><strong>Business Outcomes:</strong></p>
+            <ul>
+                <li><strong>34%</strong> reduction in time spent switching between business management tools.</li>
+                <li><strong>22%</strong> faster onboarding for new merchants through a simplified setup experience.</li>
+                <li><strong>29%</strong> increase in adoption of built-in marketing features due to tighter integration.</li>
+                <li><strong>40%</strong> decrease in support requests related to navigation and account management.</li>
+            </ul>
+            <p>Plivra demonstrates how systems thinking can simplify complex products. By focusing on connected workflows, scalable architecture, and consistent interaction patterns, the platform delivers an experience that is both intuitive today and ready to evolve tomorrow.</p>
+        </div>
+
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="portfolio.html" class="back-btn">Back to Portfolio</a>
+            <a href="https://www.figma.com/design/NV2rEmHyPEUnNMF3TgtnbT/Plivra?node-id=67-10886&t=FJ4brTW95u0ckJCp-1" target="_blank" rel="noopener" class="back-btn" style="background: transparent; border: 1px solid var(--ac, #a482fb); color: #fff;">View Figma Project</a>
+        </div>
+    </div>
+
+        <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuLinks = document.querySelectorAll('.mobile-nav-ul a');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenuBtn.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            });
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenuBtn.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        }
+        
+
+            // Expand ring on hover over interactive elements
+            document.addEventListener('mouseover', e => {
+                if (e.target.closest('a, button, [data-cursor]')) {
+                    cur.style.width = '12px';
+                    cur.style.height = '12px';
+                    ring.style.width = '50px';
+                    ring.style.height = '50px';
+                    ring.style.borderColor = 'var(--ac)';
+                }
+            });
+            document.addEventListener('mouseout', e => {
+                if (e.target.closest('a, button, [data-cursor]')) {
+                    cur.style.width = '7px';
+                    cur.style.height = '7px';
+                    ring.style.width = '30px';
+                    ring.style.height = '30px';
+                    ring.style.borderColor = 'var(--acgs)';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
+
